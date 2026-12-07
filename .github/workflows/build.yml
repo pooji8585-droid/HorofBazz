@@ -17,7 +17,7 @@ jobs:
           java-version: 17
       - name: Prepare web folder
         run: |
-          mkdir www
+                  mkdir -p www
           cp index.html manifest.json icon-192.png icon-512.png favicon.png apple-touch-icon.png www/
       - run: npm install
       - run: cp node_modules/jsqr/dist/jsQR.js www/jsQR.js
